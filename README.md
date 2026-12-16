@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1539-kth-missing-positive-number](https://github.com/Rav1Chauhan/DSA/tree/master/1539-kth-missing-positive-number) |
 | [1552-magnetic-force-between-two-balls](https://github.com/Rav1Chauhan/DSA/tree/master/1552-magnetic-force-between-two-balls) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Rav1Chauhan/DSA/tree/master/2149-rearrange-array-elements-by-sign) |
+| [2614-prime-in-diagonal](https://github.com/Rav1Chauhan/DSA/tree/master/2614-prime-in-diagonal) |
 | [2643-row-with-maximum-ones](https://github.com/Rav1Chauhan/DSA/tree/master/2643-row-with-maximum-ones) |
 ## Hash Table
 |  |
@@ -136,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/Rav1Chauhan/DSA/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/Rav1Chauhan/DSA/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/Rav1Chauhan/DSA/tree/master/0074-search-a-2d-matrix) |
+| [2614-prime-in-diagonal](https://github.com/Rav1Chauhan/DSA/tree/master/2614-prime-in-diagonal) |
 | [2643-row-with-maximum-ones](https://github.com/Rav1Chauhan/DSA/tree/master/2643-row-with-maximum-ones) |
 ## Math
 |  |
@@ -151,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0441-arranging-coins](https://github.com/Rav1Chauhan/DSA/tree/master/0441-arranging-coins) |
 | [1390-four-divisors](https://github.com/Rav1Chauhan/DSA/tree/master/1390-four-divisors) |
 | [1492-the-kth-factor-of-n](https://github.com/Rav1Chauhan/DSA/tree/master/1492-the-kth-factor-of-n) |
+| [2614-prime-in-diagonal](https://github.com/Rav1Chauhan/DSA/tree/master/2614-prime-in-diagonal) |
 ## Binary Search
 |  |
 | ------- |
@@ -311,6 +314,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0204-count-primes](https://github.com/Rav1Chauhan/DSA/tree/master/0204-count-primes) |
 | [1492-the-kth-factor-of-n](https://github.com/Rav1Chauhan/DSA/tree/master/1492-the-kth-factor-of-n) |
+| [2614-prime-in-diagonal](https://github.com/Rav1Chauhan/DSA/tree/master/2614-prime-in-diagonal) |
 ## Prime Factorization
 |  |
 | ------- |
