@@ -146,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/Rav1Chauhan/DSA/tree/master/0069-sqrtx) |
 | [0202-happy-number](https://github.com/Rav1Chauhan/DSA/tree/master/0202-happy-number) |
 | [0441-arranging-coins](https://github.com/Rav1Chauhan/DSA/tree/master/0441-arranging-coins) |
+| [1492-the-kth-factor-of-n](https://github.com/Rav1Chauhan/DSA/tree/master/1492-the-kth-factor-of-n) |
 ## Binary Search
 |  |
 | ------- |
@@ -301,4 +302,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Rav1Chauhan/DSA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0686-repeated-string-match](https://github.com/Rav1Chauhan/DSA/tree/master/0686-repeated-string-match) |
+## Number Theory
+|  |
+| ------- |
+| [1492-the-kth-factor-of-n](https://github.com/Rav1Chauhan/DSA/tree/master/1492-the-kth-factor-of-n) |
+## Prime Factorization
+|  |
+| ------- |
+| [1492-the-kth-factor-of-n](https://github.com/Rav1Chauhan/DSA/tree/master/1492-the-kth-factor-of-n) |
 <!---LeetCode Topics End-->
