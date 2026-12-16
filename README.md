@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0875-koko-eating-bananas](https://github.com/Rav1Chauhan/DSA/tree/master/0875-koko-eating-bananas) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Rav1Chauhan/DSA/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/Rav1Chauhan/DSA/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
+| [1390-four-divisors](https://github.com/Rav1Chauhan/DSA/tree/master/1390-four-divisors) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/Rav1Chauhan/DSA/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1539-kth-missing-positive-number](https://github.com/Rav1Chauhan/DSA/tree/master/1539-kth-missing-positive-number) |
 | [1552-magnetic-force-between-two-balls](https://github.com/Rav1Chauhan/DSA/tree/master/1552-magnetic-force-between-two-balls) |
@@ -146,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/Rav1Chauhan/DSA/tree/master/0069-sqrtx) |
 | [0202-happy-number](https://github.com/Rav1Chauhan/DSA/tree/master/0202-happy-number) |
 | [0441-arranging-coins](https://github.com/Rav1Chauhan/DSA/tree/master/0441-arranging-coins) |
+| [1390-four-divisors](https://github.com/Rav1Chauhan/DSA/tree/master/1390-four-divisors) |
 | [1492-the-kth-factor-of-n](https://github.com/Rav1Chauhan/DSA/tree/master/1492-the-kth-factor-of-n) |
 ## Binary Search
 |  |
@@ -309,5 +311,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prime Factorization
 |  |
 | ------- |
+| [1390-four-divisors](https://github.com/Rav1Chauhan/DSA/tree/master/1390-four-divisors) |
 | [1492-the-kth-factor-of-n](https://github.com/Rav1Chauhan/DSA/tree/master/1492-the-kth-factor-of-n) |
+## Sieve Theory
+|  |
+| ------- |
+| [1390-four-divisors](https://github.com/Rav1Chauhan/DSA/tree/master/1390-four-divisors) |
 <!---LeetCode Topics End-->
